@@ -13,3 +13,6 @@ problems, where brute force doesn't work quickly enough.
 In the case of a problem with only fewer than a couple million
 possibilities, iterate through each one of them, and see if the answer
 works.
+
+
+[ Cow Tipping](http://www.usaco.org/index.php?page=viewproblem2&cpid=689)
