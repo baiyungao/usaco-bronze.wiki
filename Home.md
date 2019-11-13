@@ -3,7 +3,7 @@ Welcome to the usaco-bronze wiki!
 Problem Category:
 
 * Dynamic Programming
-*[Greedy](https://github.com/baiyungao/usaco-bronze/wiki/Greedy)
+* [Greedy](https://github.com/baiyungao/usaco-bronze/wiki/Greedy)
 * [Complete Search](https://github.com/baiyungao/usaco-bronze/wiki/Complete-Search)
 * Flood Fill
 * Shortest Path
