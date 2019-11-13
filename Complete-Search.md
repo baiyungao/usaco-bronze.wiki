@@ -21,3 +21,4 @@ REF: [MIT Complete Search/Greedy](http://web.mit.edu/tabbott/Public/tj-sct-lectu
 * [Breed Proximity](http://www.usaco.org/index.php?page=viewproblem2&cpid=260)
 * [Fence Painting](http://www.usaco.org/index.php?page=viewproblem2&cpid=567)  -> [Solution 1](http://www.usaco.org/current/data/sol_paint_bronze_dec15.html)
  * [Milk Measurement](http://www.usaco.org/index.php?page=viewproblem2&cpid=761)
+ * [Don't Be Last!](http://www.usaco.org/index.php?page=viewproblem2&cpid=687)
