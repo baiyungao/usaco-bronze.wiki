@@ -4,7 +4,7 @@ Problem Category:
 
 * Dynamic Programming
 * Greedy
-* [Complete Search](Complete Search)
+* [Complete Search](https://github.com/baiyungao/usaco-bronze/wiki/Complete-Search)
 * Flood Fill
 * Shortest Path
 * Recursive Search Techniques
