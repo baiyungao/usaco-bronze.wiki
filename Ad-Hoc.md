@@ -1,4 +1,4 @@
 Individual implementation, math problem.
 
    * [ Promotion Counting](http://www.usaco.org/index.php?page=viewproblem2&cpid=591)
-   * [Fence Painting](http://www.usaco.org/index.php?page=viewproblem2&cpid=567)  -> [Solution 1](http://www.usaco.org/current/data/sol_paint_bronze_dec15.html)
+   * [Fence Painting](http://www.usaco.org/index.php?page=viewproblem2&cpid=567)  -> [Solution 2](http://www.usaco.org/current/data/sol_paint_bronze_dec15.html)
