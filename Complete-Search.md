@@ -17,3 +17,4 @@ works.
 REF: [MIT Complete Search/Greedy](http://web.mit.edu/tabbott/Public/tj-sct-lectures/cs_greedy.pdf)
 
 * [ Cow Tipping](http://www.usaco.org/index.php?page=viewproblem2&cpid=689)
+* [Circular Barn](http://www.usaco.org/index.php?page=viewproblem2&cpid=689)
