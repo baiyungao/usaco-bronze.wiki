@@ -18,3 +18,4 @@ Problem Category:
 * Heuristic Search
 * Approximate Search
 * Ad Hoc Problems
+   1. [ Promotion Counting](http://www.usaco.org/index.php?page=viewproblem2&cpid=591)
