@@ -17,8 +17,8 @@ Problem Category:
 * BigNums
 * Heuristic Search
 * Approximate Search
-* Ad Hoc Problems
-   1. [ Promotion Counting](http://www.usaco.org/index.php?page=viewproblem2&cpid=591)
+* [Ad Hoc Problems](https://github.com/baiyungao/usaco-bronze/wiki/Ad-Hoc)
+
 
 
 https://www.cs.purdue.edu/homes/ninghui/courses/390_Fall19/lectures.html
