@@ -19,3 +19,6 @@ Problem Category:
 * Approximate Search
 * Ad Hoc Problems
    1. [ Promotion Counting](http://www.usaco.org/index.php?page=viewproblem2&cpid=591)
+
+
+https://www.cs.purdue.edu/homes/ninghui/courses/390_Fall19/lectures.html
