@@ -17,6 +17,7 @@ Problem Category:
 * BigNums
 * Heuristic Search
 * Approximate Search
+* Simple Loop
 * [Ad Hoc Problems](https://github.com/baiyungao/usaco-bronze/wiki/Ad-Hoc)
 
 
