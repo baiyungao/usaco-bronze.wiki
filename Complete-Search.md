@@ -19,3 +19,4 @@ REF: [MIT Complete Search/Greedy](http://web.mit.edu/tabbott/Public/tj-sct-lectu
 * [ Cow Tipping](http://www.usaco.org/index.php?page=viewproblem2&cpid=689)
 * [Circular Barn](http://www.usaco.org/index.php?page=viewproblem2&cpid=689)
 * [Breed Proximity](http://www.usaco.org/index.php?page=viewproblem2&cpid=260)
+* [Fence Painting](http://www.usaco.org/index.php?page=viewproblem2&cpid=567)  Solution 1
